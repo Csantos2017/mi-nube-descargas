@@ -1,7 +1,7 @@
 {
- "version": "2.6",
- "archivo": "MiNubePropia-2.6.apk",
- "sha256": "596a485ccde3ae52dfefe6993f4f924dcde97ef9b9de8ff2613cc780f4286b43",
- "tam": 24745220,
- "notas": "Si la conexión se corta un momento al subir fotos, la app lo reintenta sola y no las duplica."
+ "version": "2.7",
+ "archivo": "MiNubePropia-2.7.apk",
+ "sha256": "fc9b19447270a51ee5c5971034c62467ffb33f2c7f416cf9dc021d8debd227c7",
+ "tam": 24746032,
+ "notas": "Si una foto no sube, la app dice la causa real. El informe comprueba si el servidor puede guardar en su disco."
 }
