@@ -1,7 +1,7 @@
 {
- "version": "2.8",
- "archivo": "MiNubePropia-2.8.apk",
- "sha256": "e74e188d42285f847afbe866f97cb2ff4140656f521f3db707a630258acbebf0",
- "tam": 24746356,
- "notas": "Nueva forma de subir fotos: en trozos pequeños, y por otro camino si el Wi-Fi corta los envíos."
+ "version": "3.0",
+ "archivo": "MiNubePropia-3.0.apk",
+ "sha256": "b8f298269c2ee4451bf386e509769105a8bb042b4a300bd2efd6d878e0f64542",
+ "tam": 24782402,
+ "notas": "Icono nuevo. La subida sigue en segundo plano aunque salgas de la app. Nueva opción en Cuenta para liberar espacio en el teléfono."
 }
