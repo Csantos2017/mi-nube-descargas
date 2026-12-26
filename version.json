@@ -1,7 +1,7 @@
 {
- "version": "2.7",
- "archivo": "MiNubePropia-2.7.apk",
- "sha256": "fc9b19447270a51ee5c5971034c62467ffb33f2c7f416cf9dc021d8debd227c7",
- "tam": 24746032,
- "notas": "Si una foto no sube, la app dice la causa real. El informe comprueba si el servidor puede guardar en su disco."
+ "version": "2.8",
+ "archivo": "MiNubePropia-2.8.apk",
+ "sha256": "e74e188d42285f847afbe866f97cb2ff4140656f521f3db707a630258acbebf0",
+ "tam": 24746356,
+ "notas": "Nueva forma de subir fotos: en trozos pequeños, y por otro camino si el Wi-Fi corta los envíos."
 }
