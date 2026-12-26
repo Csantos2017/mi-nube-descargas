@@ -1,7 +1,7 @@
 {
- "version": "2.5",
- "archivo": "MiNubePropia-2.5.apk",
- "sha256": "e2808d48f8d0ea020de712ea42138887e631c7f71ee6029d4299228f423fb04f",
- "tam": 24745216,
- "notas": "Botón de actualizaciones conectado con GitHub. El otro teléfono ya no pierde la dirección del servidor."
+ "version": "2.6",
+ "archivo": "MiNubePropia-2.6.apk",
+ "sha256": "596a485ccde3ae52dfefe6993f4f924dcde97ef9b9de8ff2613cc780f4286b43",
+ "tam": 24745220,
+ "notas": "Si la conexión se corta un momento al subir fotos, la app lo reintenta sola y no las duplica."
 }
