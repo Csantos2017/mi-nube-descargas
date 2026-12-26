@@ -1,7 +1,7 @@
 {
- "version": "3.0",
- "archivo": "MiNubePropia-3.0.apk",
- "sha256": "b8f298269c2ee4451bf386e509769105a8bb042b4a300bd2efd6d878e0f64542",
- "tam": 24782402,
- "notas": "Icono nuevo. La subida sigue en segundo plano aunque salgas de la app. Nueva opción en Cuenta para liberar espacio en el teléfono."
+ "version": "3.1",
+ "archivo": "MiNubePropia-3.1.apk",
+ "sha256": "e6373c11c593bec4977aec03fe364c5788457fc1a9ba32f72366f7a3416980f9",
+ "tam": 24785358,
+ "notas": "Archivos de más de 4 GB. Acepta HEIC, HEIF, DNG, TIFF, BMP, AVI, MKV, 3GP y M4V. En Cuenta: datos para copiar desde una PC y botón para que Android no apague el servidor."
 }
