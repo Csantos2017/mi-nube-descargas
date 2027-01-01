@@ -1,7 +1,7 @@
 {
- "version": "3.2",
- "archivo": "MiNubePropia-3.2.apk",
- "sha256": "99ed0d8d56018dadf165777e13f3085b3d8606410c5565314a19fab873999072",
- "tam": 24807163,
- "notas": "Nuevo: importar Google Fotos desde una PC. Abre la dirección de tu nube en el navegador de la PC, entra en Cuenta y toca Importar."
+ "version": "3.3",
+ "archivo": "MiNubePropia-3.3.apk",
+ "sha256": "0ccf6643085efd7528c43cbec67981f5b02abc548a7c15d255559788a819d566",
+ "tam": 24813412,
+ "notas": "Ahora puedes abrir tu nube desde cualquier red aunque cambie su dirección, y la conexión se repara sola si deja de responder. Actualiza los dos teléfonos."
 }
