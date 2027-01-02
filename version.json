@@ -1,7 +1,7 @@
 {
- "version": "3.6",
- "archivo": "MiNubePropia-3.6.apk",
- "sha256": "5ff6d406425f74da4f7952572d9b3408d5290d72bc4f819f3efb1cb37234b88f",
- "tam": 24832724,
- "notas": "El menú Cuenta sale siempre y rápido, aunque tengas miles de fotos o el disco esté ocupado. Actualiza primero el teléfono servidor."
+ "version": "3.7",
+ "archivo": "MiNubePropia-3.7.apk",
+ "sha256": "bceeb832c877c74442dfbbbfa6876024661ce73a6298f781d312ae73e75b19fd",
+ "tam": 24820824,
+ "notas": "Mantén pulsada una foto o un video para elegir varios y subirlos o eliminarlos. Lo eliminado de tu nube se guarda 30 días en la papelera. Actualiza primero el teléfono servidor."
 }
