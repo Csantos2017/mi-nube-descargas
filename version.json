@@ -1,7 +1,7 @@
 {
- "version": "3.5",
- "archivo": "MiNubePropia-3.5.apk",
- "sha256": "4379bdb375af24593927acc80bcf6d1c0bca8eca505fa6986825b8e24948fae3",
- "tam": 24813416,
- "notas": "En el teléfono servidor ya no salen las copias pequeñas de tus fotos como si fueran repetidas."
+ "version": "3.6",
+ "archivo": "MiNubePropia-3.6.apk",
+ "sha256": "5ff6d406425f74da4f7952572d9b3408d5290d72bc4f819f3efb1cb37234b88f",
+ "tam": 24832724,
+ "notas": "El menú Cuenta sale siempre y rápido, aunque tengas miles de fotos o el disco esté ocupado. Actualiza primero el teléfono servidor."
 }
