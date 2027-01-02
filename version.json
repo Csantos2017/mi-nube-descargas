@@ -1,7 +1,7 @@
 {
- "version": "3.4",
- "archivo": "MiNubePropia-3.4.apk",
- "sha256": "65bb74390f4a51ea359d00f303e6a52ada9d4ca011aa2d6471fdf26218264d8f",
+ "version": "3.5",
+ "archivo": "MiNubePropia-3.5.apk",
+ "sha256": "4379bdb375af24593927acc80bcf6d1c0bca8eca505fa6986825b8e24948fae3",
  "tam": 24813416,
- "notas": "Ahora la app encuentra tu nube sola también con datos móviles, sin cambiar ajustes, y tu nube usa dos caminos de internet a la vez. Actualiza los dos teléfonos."
+ "notas": "En el teléfono servidor ya no salen las copias pequeñas de tus fotos como si fueran repetidas."
 }
