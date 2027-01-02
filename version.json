@@ -1,7 +1,7 @@
 {
- "version": "3.3",
- "archivo": "MiNubePropia-3.3.apk",
- "sha256": "0ccf6643085efd7528c43cbec67981f5b02abc548a7c15d255559788a819d566",
- "tam": 24813412,
- "notas": "Ahora puedes abrir tu nube desde cualquier red aunque cambie su dirección, y la conexión se repara sola si deja de responder. Actualiza los dos teléfonos."
+ "version": "3.4",
+ "archivo": "MiNubePropia-3.4.apk",
+ "sha256": "65bb74390f4a51ea359d00f303e6a52ada9d4ca011aa2d6471fdf26218264d8f",
+ "tam": 24813416,
+ "notas": "Ahora la app encuentra tu nube sola también con datos móviles, sin cambiar ajustes, y tu nube usa dos caminos de internet a la vez. Actualiza los dos teléfonos."
 }
